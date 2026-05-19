@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snazzy Maps → Google Stylesheet</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Snazzy Maps → Google Stylesheet</h1>
+      <p>Paste a legacy Snazzy Maps style array and convert it to the Google Maps Platform stylesheet format.</p>
+    </header>
+
+    <main>
+      <section class="panel">
+        <label for="input">Snazzy Maps input</label>
+        <textarea
+          id="input"
+          rows="14"
+          spellcheck="false"
+          placeholder='[
+  {
+    "featureType": "road",
+    "elementType": "geometry",
+    "stylers": [{ "lightness": 100 }]
+  }
+]'
+        ></textarea>
+      </section>
+
+      <div class="actions">
+        <button type="button" id="convert" class="primary">Convert</button>
+        <span id="status" class="status" aria-live="polite"></span>
+      </div>
+
+      <section id="warnings" class="warnings hidden" aria-live="polite"></section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <label for="output">Google stylesheet output</label>
+          <button type="button" id="copy" class="secondary" disabled>Copy</button>
+        </div>
+        <textarea id="output" rows="14" readonly spellcheck="false" placeholder="Converted JSON will appear here…"></textarea>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

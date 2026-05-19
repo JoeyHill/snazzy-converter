@@ -1,0 +1,18 @@
+{
+  "name": "snazzymaps-converter",
+  "version": "1.0.0",
+  "description": "Convert legacy Snazzy Maps JSON styles to Google Maps Platform stylesheet schema",
+  "type": "module",
+  "main": "./lib/convert-snazzy-to-google.js",
+  "bin": {
+    "convert-snazzy": "./convert.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "convert": "node convert.mjs snazzy-maps.json google-output.json",
+    "extract-ids": "node scripts/extract-schema-ids.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
